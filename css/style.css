@@ -1,0 +1,184 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0 auto;
+	font-family: 'TikTok Sans', sans-serif;
+}
+
+video {
+	height: 100%;
+	width: 100%;
+	display: block;
+	object-position: center;
+	object-fit: cover;
+}
+
+.reel-page {
+	height: 100vh;
+	/* ti incuriosisce? */
+	max-width: 512px;
+	min-width: 400px;
+	position: relative;
+}
+
+.reel-header {
+
+	display: flex;
+	position: absolute;
+	align-items: center;
+	justify-content: space-between;
+	top: 0;
+	left: 0;
+	right: 0;
+	color: #fff;
+	padding: 12px 16px;
+
+	/* Inserisci qui sotto 
+	le tue regole, se necessario. */
+}
+
+.con-pallino {
+	position: relative;
+}
+
+.pallino {
+	position: absolute;
+	top: 0;
+	right: -6px;
+	width: 6px;
+	height: 6px;
+	background-color: red;
+	border-radius: 50%;
+}
+
+.reel-header nav {
+	display: flex;
+	gap: 16px;
+}
+
+.reel-header nav .attivo {
+	border-bottom: 2px solid #fff;
+	padding-bottom: 4px;
+}
+
+/* Footer */
+
+footer {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	color: #fff;
+
+	/* Inserisci qui sotto 
+	le tue regole, se necessario. */
+}
+
+.descrizione {
+	max-width: 70%;
+}
+
+.piu {
+	background-color: #fff;
+	color: #000;
+	padding: 4px 16px;
+	border-radius: 8px;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 12px 16px;
+	background-color: #000;
+}
+
+.navbar .voce {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	font-size: 12px;
+}
+
+.icona-badge {
+	position: relative;
+}
+
+.badge {
+	position: absolute;
+	top: -6px;
+	right: -10px;
+	background-color: red;
+	color: #fff;
+	font-size: 10px;
+	padding: 1px 5px;
+	border-radius: 10px;
+}
+
+/* Sidebar */
+.sidebar {
+	padding: 0 16px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	position: absolute;
+	right: 0;
+	top: 30%;
+	color: #fff;
+
+	/* Inserisci qui sotto 
+	le tue regole, se necessario. */
+}
+
+.sidebar .profilo img {
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+}
+
+.sidebar .azione {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+}
+
+.sidebar .azione i {
+	font-size: 28px;
+}
+
+.profilo {
+	position: relative;
+}
+
+.piu-profilo {
+	position: absolute;
+	bottom: -8px;
+	left: 50%;
+	transform: translateX(-50%);
+	background-color: red;
+	color: #fff;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	font-size: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+/* ---------------------
+Regole per evidenziare i blocchi 
+da rimuovere una volta concluso
+--------------------- */
+
+
+/* --------------------- */
